@@ -1,0 +1,13 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var product_1 = require("./product");
+var cart_1 = require("./cart");
+var product1 = new product_1.Product(1, "Laptop", 52000);
+var product2 = new product_1.Product(2, "keyboard", 1500);
+var product3 = new product_1.Product(3, "HDMICable", 500);
+var cart = new cart_1.Cart();
+cart.additem(product1);
+cart.additem(product2);
+cart.additem(product3);
+console.log("cart_items : ", cart.getItems());
+console.log("Total : ", cart.gettotal());

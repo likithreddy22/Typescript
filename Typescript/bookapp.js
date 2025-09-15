@@ -1,0 +1,10 @@
+"use strict";
+Object.defineProperty(exports, "__esModule", { value: true });
+var book_1 = require("./book");
+var library_1 = require("./library");
+var Book1 = new book_1.Book(1, "C.V.RAMAN", "Thakur");
+var Book2 = new book_1.Book(2, "A.P.J.Kalam", "Raman J");
+var library = new library_1.Library();
+library.additems(Book1);
+library.additems(Book2);
+console.log("Book_author : ".concat(Book2.Author, " "));
